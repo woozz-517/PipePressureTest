@@ -63,9 +63,15 @@
 
 ## 🚀 실행 방법
 
-1. Visual Studio 2022에서 `PipePressureTest.sln`을 엽니다. .NET 6 SDK와 Windows Forms 개발 도구가 필요합니다.
-2. 빌드한 뒤 실행합니다. 명령줄에서는 `dotnet run`으로 실행할 수 있습니다.
-3. 로그인 화면에서 모드를 선택하면 해당 모드의 비밀번호가 화면에 표시됩니다.
+**빌드 환경** · Windows, .NET 6 SDK, Windows Forms
+
+Visual Studio 2022에서 `PipePressureTest.sln`을 열어 빌드하고 실행합니다. 명령줄에서는 저장소 루트에서 `dotnet run`을 실행합니다.
+
+빌드 결과를 다른 PC로 옮길 때는 출력 폴더 전체를 복사하고, 해당 PC에 Windows용 **.NET 6 Desktop Runtime**을 설치합니다.
+
+검사 결과는 현재 작업 폴더의 `Result.txt`(조작자)와 `TestResult.txt`(관리자)에 저장됩니다. 이전 이력을 계속 조회하려면 쓰기 권한이 있는 같은 폴더에서 실행합니다.
+
+로그인 화면에서 모드를 선택하면 해당 모드의 비밀번호가 화면에 표시됩니다.
 
 | 모드 | 비밀번호 |
 | --- | --- |
