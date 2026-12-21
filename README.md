@@ -14,6 +14,10 @@
 
 ## 🎬 시연
 
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=Dp6Opb-wLLM"><strong>▶ YouTube에서 전체 시연 보기 · 03:30</strong></a>
+</p>
+
 ![압력 주입부터 유지, 최종 판정까지의 모의 검사](docs/images/demo.gif)
 
 <table>
