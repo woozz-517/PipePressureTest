@@ -1,4 +1,4 @@
-<h1 align="center">📈 PipePressureTest</h1>
+<h1 align="center">📈 PipePressureTest — C#·WinForms 기반 반도체 장비 배관 압력 검사 시뮬레이터</h1>
 
 <p align="center"><strong>반도체 장비 가스 배관 압력 검사 시뮬레이터</strong></p>
 
