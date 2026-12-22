@@ -1,7 +1,5 @@
 <h1 align="center">📈 PipePressureTest — C#·WinForms 기반 반도체 장비 배관 압력 검사 시뮬레이터</h1>
 
-<p align="center"><strong>반도체 장비 가스 배관 압력 검사 시뮬레이터</strong></p>
-
 <p align="center"><img alt="C#" src="https://img.shields.io/badge/C%23-512BD4?style=flat&amp;logo=dotnet&amp;logoColor=white"> <img alt="WinForms" src="https://img.shields.io/badge/WinForms-186499?style=flat&amp;logo=dotnet&amp;logoColor=white"></p>
 
 <p align="center">2026.07.30 – 07.31 · 개인 프로젝트 · .NET 6</p>
